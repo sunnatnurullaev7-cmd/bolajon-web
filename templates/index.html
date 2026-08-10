@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<title>Nutq Do'stim</title>
+<script src="https://telegram.org/js/telegram-web-app.js"></script>
+<link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+<div id="app">
+
+  <!-- ============ BOSH EKRAN ============ -->
+  <section id="screen-home" class="screen">
+    <div class="mascot">🦉</div>
+    <h1 class="title">Nutq Do'stim</h1>
+    <p class="subtitle">Qiziqarli mashqlar bilan chiroyli gapirishni o'rganamiz!</p>
+
+    <div class="card-grid">
+      <div class="game-card color-1" data-game="letters">
+        <div class="emoji">🔤</div>
+        <div class="info">
+          <h3>Harflarni top</h3>
+          <p>Rasmga qarab to'g'ri harfni tanla</p>
+        </div>
+      </div>
+
+      <div class="game-card color-2" data-game="sounds">
+        <div class="emoji">🗣</div>
+        <div class="info">
+          <h3>Tovushni ayt</h3>
+          <p>Eshit va so'zni takrorla</p>
+        </div>
+      </div>
+
+      <div class="game-card color-3" data-game="words">
+        <div class="emoji">🧩</div>
+        <div class="info">
+          <h3>Rasm va so'z</h3>
+          <p>Rasmga mos so'zni tanla</p>
+        </div>
+      </div>
+    </div>
+
+    <p class="footer-note">Har bir mashqdan so'ng natijangiz botga yuboriladi 🎉</p>
+  </section>
+
+  <!-- ============ O'YIN EKRANI ============ -->
+  <section id="screen-game" class="screen hidden">
+    <div class="top-bar">
+      <button class="back-btn" id="btn-back">⬅️</button>
+      <div style="flex:1; margin: 0 12px;">
+        <div class="progress-bar-wrap"><div class="progress-bar" id="progress-bar"></div></div>
+      </div>
+      <span id="score-live" style="font-weight:700; color:#f2661a;">0</span>
+    </div>
+
+    <div class="question-box" id="question-box">
+      <!-- JS bilan to'ldiriladi -->
+    </div>
+  </section>
+
+  <!-- ============ NATIJA EKRANI ============ -->
+  <section id="screen-result" class="screen hidden">
+    <div class="result-emoji" id="result-emoji">🎉</div>
+    <h2 class="title" id="result-title">Ajoyib!</h2>
+    <div class="stars" id="result-stars">⭐⭐⭐</div>
+    <p class="score-text" id="result-score">8/10</p>
+    <button class="btn" id="btn-restart">🔁 Yana o'ynash</button>
+    <button class="btn ghost" id="btn-home">🏠 Bosh sahifa</button>
+  </section>
+
+</div>
+
+<script src="/static/js/exercises.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>
